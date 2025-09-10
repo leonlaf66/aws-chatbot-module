@@ -17,7 +17,7 @@ data "aws_iam_policy_document" "chatbot_policy" {
   statement {
     effect = "Allow"
     actions = [
-      "cloudwatch:DescribeAlarms",
+      "cloudwatch:*",
     ]
     resources = ["*"]
   }
