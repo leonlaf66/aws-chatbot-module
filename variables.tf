@@ -1,12 +1,7 @@
 variable "common_tags" {
-  description = "Description of resources."
-  type        = object ({
-    BusinessUnit = string
-    Component    = string
-    Env          = string
-    Project      = string
-    Team         = string
-  })
+  description = "A map of common tags to apply to all resources."
+  type        = map(string)
+  default     = {}
 }
 
 variable "slack_team_id" {
